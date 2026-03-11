@@ -1,24 +1,17 @@
-# Fitbit App Public Site Template
+# Fitbit App Public Site
 
-This folder is a template for a separate public repo or GitHub Pages site.
+This repo backs the public GitHub Pages site for the Fitbit app registration.
+
+Site URL: `https://annawoodard.github.io/fitbit-sync-site/`
 
 Do not publish the main `health` repo. It contains private health and fitness data.
 
-## Suggested use
+## Fitbit form URLs
 
-1. Create a new public GitHub repo, for example `anna-fitbit-sync-site`.
-2. Copy these files into that repo.
-3. Enable GitHub Pages.
-4. Use the published URLs in the Fitbit app registration form.
-
-## Suggested URLs
-
-If your Pages site is `https://USERNAME.github.io/anna-fitbit-sync-site/`, use:
-
-- Application Website URL: `https://USERNAME.github.io/anna-fitbit-sync-site/`
-- Organization Website URL: `https://USERNAME.github.io/anna-fitbit-sync-site/`
-- Terms of Service URL: `https://USERNAME.github.io/anna-fitbit-sync-site/terms`
-- Privacy Policy URL: `https://USERNAME.github.io/anna-fitbit-sync-site/privacy`
+- Application Website URL: `https://annawoodard.github.io/fitbit-sync-site/`
+- Organization Website URL: `https://annawoodard.github.io/fitbit-sync-site/`
+- Terms of Service URL: `https://annawoodard.github.io/fitbit-sync-site/terms`
+- Privacy Policy URL: `https://annawoodard.github.io/fitbit-sync-site/privacy`
 
 ## Fitbit form values
 
@@ -27,4 +20,3 @@ If your Pages site is `https://USERNAME.github.io/anna-fitbit-sync-site/`, use:
 - OAuth 2.0 Application Type: `Personal`
 - Redirect URL: `http://127.0.0.1:8765/callback`
 - Default Access Type: `Read-Only`
-

@@ -2,6 +2,8 @@
 
 Anna Health Sync is a personal-use application created to access Fitbit data belonging to its owner for local analysis, visualization, and fitness coaching.
 
+Home: <https://annawoodard.github.io/fitbit-sync-site/>
+
 ## Data Collected
 
 This application may access Fitbit data such as:
@@ -34,4 +36,3 @@ The account owner may delete local tokens and downloaded data at any time.
 ## Contact
 
 For questions about this application, contact the owner of the repository or website where this policy is published.
-

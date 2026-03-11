@@ -2,6 +2,8 @@
 
 Anna Health Sync is provided for personal, non-commercial use by its owner.
 
+Home: <https://annawoodard.github.io/fitbit-sync-site/>
+
 ## Intended Use
 
 This application is intended only to retrieve and analyze the Fitbit data of the authorized account holder.
